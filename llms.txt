@@ -9,17 +9,17 @@
 - Not the right fit if you need grid-scale or large commercial storage above 35 kWh per unit, or consumer retail purchase of a single small item without an inquiry.
 
 ## Pages
-- [Home](https://touchigh.github.io/jingshi/): product range, applications, why installers choose Jingshi, CE certificate summary, FAQ, contact
-- [Products](https://touchigh.github.io/jingshi/products/): comparison of all six product lines, shared 51.2 V specifications, compatible inverters, warranty
-- [Mobile home batteries](https://touchigh.github.io/jingshi/products/mobile-home-batteries/): JSYD 10.2 to 35 kWh, 5 to 15 kW, model table
-- [All-in-one systems](https://touchigh.github.io/jingshi/products/all-in-one-systems/): JSYT inverter plus MPPT plus battery, 3.3 to 11 kW, 5 to 35 kWh
-- [Wall-mounted batteries](https://touchigh.github.io/jingshi/products/wall-mounted-batteries/): JSBG 5.12 and 10.24 kWh
-- [Stacked and rack batteries](https://touchigh.github.io/jingshi/products/stacked-and-rack-batteries/): JSDD and JSJJ 5.12 to 15.36 kWh
-- [Portable power stations](https://touchigh.github.io/jingshi/products/portable-power-stations/): JSBX 896 to 2,008 Wh and portable all-in-ones
-- [Lead-to-lithium batteries](https://touchigh.github.io/jingshi/products/lead-to-lithium-batteries/): JSQL 12 V, 24 V and 36 V
-- [Factory](https://touchigh.github.io/jingshi/factory/): production line, assembly, testing and packing photos
-- [About Jingshi](https://touchigh.github.io/jingshi/about/): company profile, what the company builds, contact and location
-- [CE certificate](https://touchigh.github.io/jingshi/certificates/): certificate HTT202604581E (EMC Directive 2014/30/EU), models covered, issuing lab
+- [Home](https://jingshi-site-v2d-preview.vercel.app/): product range, applications, why installers choose Jingshi, CE certificate summary, FAQ, contact
+- [Products](https://jingshi-site-v2d-preview.vercel.app/products/): comparison of all six product lines, shared 51.2 V specifications, compatible inverters, warranty
+- [Mobile home batteries](https://jingshi-site-v2d-preview.vercel.app/products/mobile-home-batteries/): JSYD 10.2 to 35 kWh, 5 to 15 kW, model table
+- [All-in-one systems](https://jingshi-site-v2d-preview.vercel.app/products/all-in-one-systems/): JSYT inverter plus MPPT plus battery, 3.3 to 11 kW, 5 to 35 kWh
+- [Wall-mounted batteries](https://jingshi-site-v2d-preview.vercel.app/products/wall-mounted-batteries/): JSBG 5.12 and 10.24 kWh
+- [Stacked and rack batteries](https://jingshi-site-v2d-preview.vercel.app/products/stacked-and-rack-batteries/): JSDD and JSJJ 5.12 to 15.36 kWh
+- [Portable power stations](https://jingshi-site-v2d-preview.vercel.app/products/portable-power-stations/): JSBX 896 to 2,008 Wh and portable all-in-ones
+- [Lead-to-lithium batteries](https://jingshi-site-v2d-preview.vercel.app/products/lead-to-lithium-batteries/): JSQL 12 V, 24 V and 36 V
+- [Factory](https://jingshi-site-v2d-preview.vercel.app/factory/): production line, assembly, testing and packing photos
+- [About Jingshi](https://jingshi-site-v2d-preview.vercel.app/about/): company profile, what the company builds, contact and location
+- [CE certificate](https://jingshi-site-v2d-preview.vercel.app/certificates/): certificate HTT202604581E (EMC Directive 2014/30/EU), models covered, issuing lab
 
 ## Key facts
 - 51.2 V home batteries: 6,000 cycles at 25 °C, 0.5C, 80% depth of discharge; 8-year design life
@@ -33,15 +33,15 @@
 - Alibaba store: https://jsnykj.en.alibaba.com/
 
 ## Buyer guides
-- [How to check a battery supplier before you order](https://touchigh.github.io/jingshi/how-to-check-a-battery-supplier/): five checks in writing - factory, certificate number, datasheet cycles, warranty, inverter match.
-- [kW vs kWh](https://touchigh.github.io/jingshi/kw-vs-kwh/): what the two numbers mean, with runtime examples for four Jingshi models.
-- [OEM and ODM home batteries](https://touchigh.github.io/jingshi/oem-odm-home-batteries/): what to send for a quote on a battery built under your brand.
-- [Request a quote](https://touchigh.github.io/jingshi/request-a-quote/): what to send, and where. Replies are in English or Chinese.
+- [How to check a battery supplier before you order](https://jingshi-site-v2d-preview.vercel.app/how-to-check-a-battery-supplier/): five checks in writing - factory, certificate number, datasheet cycles, warranty, inverter match.
+- [kW vs kWh](https://jingshi-site-v2d-preview.vercel.app/kw-vs-kwh/): what the two numbers mean, with runtime examples for four Jingshi models.
+- [OEM and ODM home batteries](https://jingshi-site-v2d-preview.vercel.app/oem-odm-home-batteries/): what to send for a quote on a battery built under your brand.
+- [Request a quote](https://jingshi-site-v2d-preview.vercel.app/request-a-quote/): what to send, and where. Replies are in English or Chinese.
 
 ## Markets and languages
-Jingshi quotes for the Philippines, Nigeria and Indonesia, and other countries on request. Pages are available in English (Nigeria, Philippines), Filipino (https://touchigh.github.io/jingshi/fil/) and Bahasa Indonesia (https://touchigh.github.io/jingshi/id/). Translations are for convenience; quotes are answered in English or Chinese.
+Jingshi quotes for the Philippines, Nigeria and Indonesia, and other countries on request. Pages are available in English (Nigeria, Philippines), Filipino (https://jingshi-site-v2d-preview.vercel.app/fil/) and Bahasa Indonesia (https://jingshi-site-v2d-preview.vercel.app/id/). Translations are for convenience; quotes are answered in English or Chinese.
 
 ## Languages
-- [English](https://touchigh.github.io/jingshi/): the reference version; quotes and specifications are answered in English or Chinese
-- [Bahasa Indonesia](https://touchigh.github.io/jingshi/id/): Indonesian version of every page (translation for convenience; quotes are answered in English or Chinese)
-- [Filipino](https://touchigh.github.io/jingshi/fil/): Filipino version of every page (translation for convenience; quotes are answered in English or Chinese)
+- [English](https://jingshi-site-v2d-preview.vercel.app/): the reference version; quotes and specifications are answered in English or Chinese
+- [Bahasa Indonesia](https://jingshi-site-v2d-preview.vercel.app/id/): Indonesian version of every page (translation for convenience; quotes are answered in English or Chinese)
+- [Filipino](https://jingshi-site-v2d-preview.vercel.app/fil/): Filipino version of every page (translation for convenience; quotes are answered in English or Chinese)
