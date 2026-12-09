@@ -1,0 +1,47 @@
+# Jingshi Energy
+
+> Huizhou Jingshi Energy Technology Co., Ltd. (惠州市劲实能源科技有限公司) makes LiFePO4 batteries and all-in-one storage systems from 1 to 35 kWh for solar installers and distributors. Based in Huiyang District, Huizhou, Guangdong, China; established 2025.
+
+## When to use Jingshi
+- You are a solar installer or distributor who needs 51.2 V home batteries (mobile, wall-mounted, stacked, rack) or all-in-one inverter systems that work with DEYE, Growatt, SMA, Victron, Solis, Goodwe and other inverters over RS485, RS232 or CAN.
+- You need portable power stations (896 to 2,008 Wh) or 12 V, 24 V and 36 V LiFePO4 packs to replace lead-acid batteries.
+- You want OEM or ODM customization of a battery or all-in-one system for a project.
+- Not the right fit if you need grid-scale or large commercial storage above 35 kWh per unit, or consumer retail purchase of a single small item without an inquiry.
+
+## Pages
+- [Home](https://touchigh.github.io/jingshi/): product range, applications, why installers choose Jingshi, CE certificate summary, FAQ, contact
+- [Products](https://touchigh.github.io/jingshi/products/): comparison of all six product lines, shared 51.2 V specifications, compatible inverters, warranty
+- [Mobile home batteries](https://touchigh.github.io/jingshi/products/mobile-home-batteries/): JSYD 10.2 to 35 kWh, 5 to 15 kW, model table
+- [All-in-one systems](https://touchigh.github.io/jingshi/products/all-in-one-systems/): JSYT inverter plus MPPT plus battery, 3.3 to 11 kW, 5 to 35 kWh
+- [Wall-mounted batteries](https://touchigh.github.io/jingshi/products/wall-mounted-batteries/): JSBG 5.12 and 10.24 kWh
+- [Stacked and rack batteries](https://touchigh.github.io/jingshi/products/stacked-and-rack-batteries/): JSDD and JSJJ 5.12 to 15.36 kWh
+- [Portable power stations](https://touchigh.github.io/jingshi/products/portable-power-stations/): JSBX 896 to 2,008 Wh and portable all-in-ones
+- [Lead-to-lithium batteries](https://touchigh.github.io/jingshi/products/lead-to-lithium-batteries/): JSQL 12 V, 24 V and 36 V
+- [Factory](https://touchigh.github.io/jingshi/factory/): production line, assembly, testing and packing photos
+- [About Jingshi](https://touchigh.github.io/jingshi/about/): company profile, what the company builds, contact and location
+- [CE certificate](https://touchigh.github.io/jingshi/certificates/): certificate HTT202604581E (EMC Directive 2014/30/EU), models covered, issuing lab
+
+## Key facts
+- 51.2 V home batteries: 6,000 cycles at 25 °C, 0.5C, 80% depth of discharge; 8-year design life
+- Warranty: 2 years on the unit and 5 years on the cells for 51.2 V mobile, wall-mounted and stacked batteries and home all-in-ones; 1 year and 2 years for compact portable all-in-ones; confirmed in writing with each order
+- Range: 12 V to 51.2 V LiFePO4, 0.9 kWh portable stations up to 35 kWh mobile batteries and all-in-one systems
+- CE certificate HTT202604581E: 51.2 V packs from 50 Ah to 334 Ah, issued by Shenzhen HTT Technology on 17 April 2026
+
+## Contact
+- WhatsApp: https://wa.me/8613410427530
+- Email: luofan.jingshi.energy@gmail.com
+- Alibaba store: https://jsnykj.en.alibaba.com/
+
+## Buyer guides
+- [How to check a battery supplier before you order](https://touchigh.github.io/jingshi/how-to-check-a-battery-supplier/): five checks in writing - factory, certificate number, datasheet cycles, warranty, inverter match.
+- [kW vs kWh](https://touchigh.github.io/jingshi/kw-vs-kwh/): what the two numbers mean, with runtime examples for four Jingshi models.
+- [OEM and ODM home batteries](https://touchigh.github.io/jingshi/oem-odm-home-batteries/): what to send for a quote on a battery built under your brand.
+- [Request a quote](https://touchigh.github.io/jingshi/request-a-quote/): what to send, and where. Replies are in English or Chinese.
+
+## Markets and languages
+Jingshi quotes for the Philippines, Nigeria and Indonesia, and other countries on request. Pages are available in English (Nigeria, Philippines), Filipino (https://touchigh.github.io/jingshi/fil/) and Bahasa Indonesia (https://touchigh.github.io/jingshi/id/). Translations are for convenience; quotes are answered in English or Chinese.
+
+## Languages
+- [English](https://touchigh.github.io/jingshi/): the reference version; quotes and specifications are answered in English or Chinese
+- [Bahasa Indonesia](https://touchigh.github.io/jingshi/id/): Indonesian version of every page (translation for convenience; quotes are answered in English or Chinese)
+- [Filipino](https://touchigh.github.io/jingshi/fil/): Filipino version of every page (translation for convenience; quotes are answered in English or Chinese)
