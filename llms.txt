@@ -39,9 +39,25 @@
 - [Request a quote](https://jingshi-site-v2d-preview.vercel.app/request-a-quote/): what to send, and where. Replies are in English or Chinese.
 
 ## Markets and languages
-Jingshi quotes for the Philippines, Nigeria and Indonesia, and other countries on request. Pages are available in English (Nigeria, Philippines), Filipino (https://jingshi-site-v2d-preview.vercel.app/fil/) and Bahasa Indonesia (https://jingshi-site-v2d-preview.vercel.app/id/). Translations are for convenience; quotes are answered in English or Chinese.
+Jingshi quotes for the Philippines, Nigeria and Indonesia, and other countries on request. Pages are available in 17 languages, listed under Languages. Translations are for convenience; quotes are answered in English or Chinese.
+
 
 ## Languages
-- [English](https://jingshi-site-v2d-preview.vercel.app/): the reference version; quotes and specifications are answered in English or Chinese
-- [Bahasa Indonesia](https://jingshi-site-v2d-preview.vercel.app/id/): Indonesian version of every page (translation for convenience; quotes are answered in English or Chinese)
-- [Filipino](https://jingshi-site-v2d-preview.vercel.app/fil/): Filipino version of every page (translation for convenience; quotes are answered in English or Chinese)
+The site is available in 17 languages; English is the reference version.
+- [简体中文](https://jingshi-site-v2d-preview.vercel.app/zh-cn/): zh-CN
+- [English](https://jingshi-site-v2d-preview.vercel.app/): en
+- [繁體中文](https://jingshi-site-v2d-preview.vercel.app/zh-tw/): zh-TW
+- [日本語](https://jingshi-site-v2d-preview.vercel.app/ja/): ja
+- [한국어](https://jingshi-site-v2d-preview.vercel.app/ko/): ko
+- [ไทย](https://jingshi-site-v2d-preview.vercel.app/th/): th
+- [Tiếng Việt](https://jingshi-site-v2d-preview.vercel.app/vi/): vi
+- [Bahasa Indonesia](https://jingshi-site-v2d-preview.vercel.app/id/): id
+- [Bahasa Melayu](https://jingshi-site-v2d-preview.vercel.app/ms/): ms
+- [हिन्दी](https://jingshi-site-v2d-preview.vercel.app/hi/): hi
+- [Filipino](https://jingshi-site-v2d-preview.vercel.app/fil/): tl
+- [Español](https://jingshi-site-v2d-preview.vercel.app/es/): es
+- [Français](https://jingshi-site-v2d-preview.vercel.app/fr/): fr
+- [Deutsch](https://jingshi-site-v2d-preview.vercel.app/de/): de
+- [Português](https://jingshi-site-v2d-preview.vercel.app/pt/): pt
+- [العربية](https://jingshi-site-v2d-preview.vercel.app/ar/): ar
+- [Русский](https://jingshi-site-v2d-preview.vercel.app/ru/): ru
