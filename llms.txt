@@ -39,7 +39,7 @@
 - [Request a quote](https://jingshi-site-v2d-preview.vercel.app/request-a-quote/): what to send, and where. Replies are in English or Chinese.
 
 ## Markets and languages
-Jingshi quotes for the Philippines, Nigeria and Indonesia, and other countries on request. Pages are available in 17 languages, listed under Languages. Translations are for convenience; quotes are answered in English or Chinese.
+Jingshi quotes for the Philippines, Nigeria and Indonesia, and other countries on request. Pages are available in 17 languages, listed under Languages.
 
 
 ## Languages
