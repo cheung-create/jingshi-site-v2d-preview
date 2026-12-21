@@ -22,7 +22,7 @@
 - [CE certificate](https://jingshi-site-v2d-preview.vercel.app/certificates/): certificate HTT202604581E (EMC Directive 2014/30/EU), models covered, issuing lab
 
 ## Key facts
-- 51.2 V home batteries: 6,000 cycles at 25 °C, 0.5C, 80% depth of discharge; 8-year design life
+- 51.2 V home batteries: 8,000 cycles at 25 °C, 0.5C, 80% depth of discharge; 8-year design life
 - Warranty: 2 years on the unit and 5 years on the cells for 51.2 V mobile, wall-mounted and stacked batteries and home all-in-ones; 1 year and 2 years for compact portable all-in-ones; confirmed in writing with each order
 - Range: 12 V to 51.2 V LiFePO4, 0.9 kWh portable stations up to 35 kWh mobile batteries and all-in-one systems
 - CE certificate HTT202604581E: 51.2 V packs from 50 Ah to 334 Ah, issued by Shenzhen HTT Technology on 17 April 2026
